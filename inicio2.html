@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Página Principal</title>
+    
+    <!-- Compiled and minified CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <!-- Compiled and minified JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+</head>
+
+<style>
+body {
+    background-color: #FFF8E1;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #6D5142;
+    text-align: center;
+}
+
+nav {
+    background-color: #B7D7A8;
+}
+
+nav a {
+    color: #6D5142;
+}
+
+.brand-logo {
+    font-family: Georgia, serif;
+    left: 0 !important;
+    right: auto !important;
+    margin-left: 20px;
+}
+
+h3 {
+    font-family: Georgia, serif;
+    color: #6D5142;
+    margin: 35px;
+}
+
+h4 {
+    font-family: Georgia, serif;
+    color: #8FAF7A;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 20px 50px;
+    text-align: justify;
+}
+
+.btn {
+    background-color: #8FAF7A;
+    color: white;
+    border-radius: 3px;
+    box-shadow: none;
+}
+
+.btn:hover {
+    background-color: #A7C957;
+    box-shadow: none;
+}
+
+</style>
+<body>
+
+<script>
+    alert("¡Bienvenido a nuestra cafetería escolar!\nHas ingresado correctamente.");
+</script>
+
+    <nav>
+    <div class="nav-wrapper">
+      <a href="#" class="brand-logo">Cafeteria CECyTEM</a>
+      <ul id="nav-mobile" class="right hide-on-med-and-down">
+        <li><a href="inicio2.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="collapsible.html">Pedidos</a></li>
+        <li><a href="quejas.html">Quejas</a></li>
+      </ul>
+    </div>
+  </nav>
+<div >
+ <h3 class="center-align">Cafetería CECyTEM</h3>
+</div>
+
+<h4 id="saludo"></h4>
+
+<script>
+    var datos = new URLSearchParams(window.location.search);
+
+    var nombre = datos.get("nombre");
+
+    document.getElementById("saludo").innerHTML =
+    "¡Bienvenid@!"
+</script>
+
+<p>
+Nos complace darte la bienvenida a este espacio creado especialmente para los alumnos, docentes y personal
+de nuestra comunidad educativa. Nuestra cafetería es un lugar donde podrás disfrutar de diferentes alimentos y
+bebidas durante tus descansos, convivir con tus compañeros y recargar energías para continuar con tus actividades
+escolares.
+</p>
+
+<p>
+Nuestro propósito es ofrecer un servicio accesible, organizado y de calidad, brindando distintas opciones de
+alimentos que se adapten a los gustos y necesidades de nuestra comunidad estudiantil. Buscamos que cada integrante
+del plantel pueda encontrar algo de su agrado, con información clara sobre los productos disponibles, sus precios
+y los tiempos de espera.
+</p>
+
+<p>
+  A través de esta página web queremos facilitar la comunicación entre los usuarios y la cafetería, permitiendo consultar
+  el menú, realizar pedidos y revisar el tiempo aproximado de espera. De esta manera, buscamos aprovechar las
+  herramientas tecnológicas para mejorar la organización y hacer que el servicio sea más práctico y eficiente. 
+  También nos interesa conocer tu opinión, por lo que contamos con un espacio donde podrás compartir sugerencias,
+  comentarios o quejas que nos ayuden a identificar aspectos que podemos mejorar. Tu participación es importante
+  para seguir ofreciendo una mejor experiencia a toda nuestra comunidad.
+
+Queremos que nuestra cafetería sea más que un lugar para comprar alimentos; buscamos que sea un espacio
+agradable, de convivencia y atención, donde cada persona se sienta bienvenida.
+</p>
+
+<p>¡Gracias por visitarnos! Esperamos que disfrutes de nuestros productos y tengas una excelente experiencia en la
+  Cafetería Escolar del CECyTEM.</p>
+
+<p>¡Tu descanso también tiene buen sabor!</p>
+
+<a href="menu.html" class="waves-effect waves-light btn">
+    <i class="material-icons right">arrow_forward</i>
+    Siguiente
+</a>
+        
+
+</body>
+
+</html>
