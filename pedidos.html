@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caféteria CECyTEM</title>
+
+        <!-- Compiled and minified CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <!-- Compiled and minified JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+</head>
+<style>
+    body {
+    background-color: #FFF8E1;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #6D5142;
+    text-align: center;
+}
+
+
+nav {
+    background-color: #B7D7A8;
+}
+
+nav a {
+    color: #6D5142;
+}
+
+.brand-logo {
+    font-family: Georgia, serif;
+    left: 0 !important;
+    right: auto !important;
+    margin-left: 20px;
+}
+
+h3 {
+    font-family: Georgia, serif;
+    color: #6D5142;
+    margin: 35px;
+    font-weight: bold;
+}
+
+h4 {
+    font-family: Georgia, serif;
+    color: #8FAF7A;
+    margin-top: 30px;
+}
+
+p {
+    font-size: 16px;
+    color: #6D5142;
+}
+
+
+.collapsible {
+    max-width: 750px;
+    margin: 20px auto;
+    border: 1px solid #BCA89A;
+    box-shadow: none;
+}
+
+.collapsible-header {
+    background-color: #B7D7A8;
+    color: #6D5142;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    border-bottom: 1px solid #BCA89A;
+    text-align: left;
+}
+
+.collapsible-header i {
+    color: #6D5142;
+}
+
+.collapsible-body {
+    background-color: #F5E6C8;
+    border-bottom: 1px solid #BCA89A;
+    text-align: left;
+}
+
+input[type="number"] {
+    background-color: white !important;
+    border: 1px solid #BCA89A !important;
+    border-radius: 3px !important;
+    box-shadow: none !important;
+    width: 65px !important;
+    height: 30px !important;
+    text-align: center;
+    color: #6D5142;
+}
+
+button.btn {
+    background-color: #8FAF7A;
+    color: white;
+    border-radius: 3px;
+    box-shadow: none;
+    margin: 20px;
+}
+
+button.btn:hover {
+    background-color: #A7C957;
+    box-shadow: none;
+}
+
+/* Resumen del pedido */
+#resultado {
+    background-color: #F5E6C8;
+    border: 1px solid #BCA89A;
+    border-radius: 5px;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 20px;
+    color: #6D5142;
+}
+
+#resultado h5 {
+    font-family: Georgia, serif;
+    color: #6D5142;
+    font-weight: bold;
+}
+</style>
+<body>
+        <nav>
+    <div class="nav-wrapper">
+      <a href="#" class="brand-logo">Pedidos</a>
+      <ul id="nav-mobile" class="right hide-on-med-and-down">
+        <li><a href="inicio2.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="pedidos.html">Pedidos</a></li>
+        <li><a href="quejas.html">Quejas</a></li>
+      </ul>
+    </div>
+  </nav>
+<div >
+ 
+</div>
+
+  <h3 class="center-align">¡Realiza tu pedido!</h3>
+    <p>Selecciona los productos que deseas y escribe la cantidad.</p>
+
+    <h4>Alimentos</h4>
+
+    <ul class="collapsible">
+
+        <li>
+            <div class="collapsible-header">
+                <i class="material-icons">lunch_dining</i>
+                Tortas y antojitos
+            </div>
+            <div class="collapsible-body" id="tortas"></div>
+        </li>
+
+        <li>
+            <div class="collapsible-header">
+                <i class="material-icons">restaurant</i>
+                Tamales
+            </div>
+            <div class="collapsible-body" id="tamales"></div>
+        </li>
+
+        <li>
+            <div class="collapsible-header">
+                <i class="material-icons">fastfood</i>
+                Tacos y burritos
+            </div>
+            <div class="collapsible-body" id="tacos"></div>
+        </li>
+
+        <li>
+            <div class="collapsible-header">
+                <i class="material-icons">restaurant_menu</i>
+                Quesadillas
+            </div>
+            <div class="collapsible-body" id="quesadillas"></div>
+        </li>
+
+        <li>
+            <div class="collapsible-header">
+                <i class="material-icons">soup_kitchen</i>
+                Platillos
+            </div>
+            <div class="collapsible-body" id="platillos"></div>
+        </li>
+
+        <li>
+            <div class="collapsible-header">
+                <i class="material-icons">local_pizza</i>
+                Pizzas
+            </div>
+            <div class="collapsible-body" id="pizzas"></div>
+        </li>
+
+        <li>
+            <div class="collapsible-header">
+                <i class="material-icons">eco</i>
+                Fruta
+            </div>
+            <div class="collapsible-body" id="fruta"></div>
+        </li>
+
+        <li>
+            <div class="collapsible-header">
+                <i class="material-icons">cake</i>
+                Postres
+            </div>
+            <div class="collapsible-body" id="postres"></div>
+        </li>
+
+        <li>
+            <div class="collapsible-header">
+                <i class="material-icons">cookie</i>
+                Snacks
+            </div>
+            <div class="collapsible-body" id="snacks"></div>
+        </li>
+
+    </ul>
+
+
+    <h4>¿Gustas algo para beber?</h4>
+
+    <ul class="collapsible">
+        <li>
+            <div class="collapsible-header">
+                <i class="material-icons">local_cafe</i>
+                Bebidas
+            </div>
+            <div class="collapsible-body" id="bebidas"></div>
+        </li>
+    </ul>
+
+
+    <br>
+
+    <button class="btn brown" onclick="confirmarPedido()">
+        Confirmar pedido
+    </button>
+
+
+    <h4>Resumen de tu pedido</h4>
+
+    <div id="resultado"></div>
+
+</div>
+
+
+<script>
+
+
+var categorias = [
+
+    {
+        id: "tortas",
+        productos: [
+            ["Torta de milanesa", 40],
+            ["Torta de mole verde", 40],
+            ["Torta de pastor", 50],
+            ["Torta de salchicha", 40],
+            ["Cuernito", 40],
+            ["Hamburguesa", 50],
+            ["Pambazo de mole verde", 35],
+            ["Pambazo de tinga", 35],
+            ["Pambazo de papa y chorizo", 35],
+            ["Molletes", 30]
+        ]
+    },
+
+    {
+        id: "tamales",
+        productos: [
+            ["Tamal de mole verde", 20],
+            ["Tamal dulce", 20]
+        ]
+    },
+
+    {
+        id: "tacos",
+        productos: [
+            ["Tacos dorados de pollo", 40],
+            ["Tacos dorados de queso", 40],
+            ["Burrito", 35],
+            ["Tacos de guisado de tinga", 25],
+            ["Tacos de guisado de mole verde", 25],
+            ["Tacos de guisado de milanesa", 25],
+            ["Tostada", 30]
+        ]
+    },
+
+    {
+        id: "quesadillas",
+        productos: [
+            ["Quesadillas de mole verde (2)", 40],
+            ["Quesadillas de queso (2)", 40],
+            ["Sincronizada", 35]
+        ]
+    },
+
+    {
+        id: "platillos",
+        productos: [
+            ["Pozole rojo 1/2 litro", 50],
+            ["Sopa fría", 35],
+            ["Enchiladas", 40],
+            ["Enfrijoladas", 40],
+            ["Nachos", 35]
+        ]
+    },
+
+    {
+        id: "pizzas",
+        productos: [
+            ["Pizza de pepperoni", 25],
+            ["Pizza hawaiana", 25],
+            ["Pizza de queso", 25]
+        ]
+    },
+
+    {
+        id: "fruta",
+        productos: [
+            ["Sandía", 25],
+            ["Pepino", 25],
+            ["Jícama", 25]
+        ]
+    },
+
+    {
+        id: "postres",
+        productos: [
+            ["Gelatina", 20],
+            ["Panqué de queso", 20],
+            ["Galletas de chispas de chocolate", 18],
+            ["Muffin de chocolate", 35]
+        ]
+    },
+
+    {
+        id: "snacks",
+        productos: [
+            ["Papas fritas", 35],
+            ["Platanitos", 35]
+        ]
+    }
+
+];
+
+
+var listaBebidas = [
+    ["Horchata", 40],
+    ["Jamaica", 40],
+    ["Limón", 40],
+    ["Té", 20],
+    ["Café", 25],
+    ["Coca-Cola", 25],
+    ["Café Starbucks", 40],
+    ["Jumex", 20],
+    ["Electrolitos", 40],
+    ["Santa Clara", 20]
+];
+
+
+function mostrarProductos() {
+
+    for (var i = 0; i < categorias.length; i++) {
+
+        var texto = "";
+
+        for (var j = 0; j < categorias[i].productos.length; j++) {
+
+            texto += "<p>";
+            texto += categorias[i].productos[j][0];
+            texto += " - $" + categorias[i].productos[j][1];
+
+            texto += "<input type='number' min='0' step='1' value='0' ";
+            texto += "id='producto" + i + "_" + j + "' ";
+            texto += "style='width:65px; margin-left:15px;'>";
+
+            texto += "</p>";
+
+        }
+
+        document.getElementById(categorias[i].id).innerHTML = texto;
+
+    }
+
+}
+
+
+function mostrarBebidas() {
+
+    var texto = "";
+
+    for (var i = 0; i < listaBebidas.length; i++) {
+
+        texto += "<p>";
+        texto += listaBebidas[i][0] + " - $" + listaBebidas[i][1];
+
+        texto += "<input type='number' min='0' step='1' value='0' ";
+        texto += "id='bebida" + i + "' ";
+        texto += "style='width:65px; margin-left:15px;'>";
+
+        texto += "</p>";
+
+    }
+
+    document.getElementById("bebidas").innerHTML = texto;
+
+}
+
+
+function confirmarPedido() {
+
+    var total = 0;
+    var pedido = "";
+
+    for (var i = 0; i < categorias.length; i++) {
+
+        for (var j = 0; j < categorias[i].productos.length; j++) {
+
+            var cantidad = Number(
+                document.getElementById("producto" + i + "_" + j).value
+            );
+
+            if (cantidad > 0) {
+
+                total = total + cantidad * categorias[i].productos[j][1];
+
+                pedido += "<p>" + cantidad + " x " +
+                categorias[i].productos[j][0] + "</p>";
+
+            }
+
+        }
+
+    }
+
+
+    for (var i = 0; i < listaBebidas.length; i++) {
+
+        var cantidad = Number(
+            document.getElementById("bebida" + i).value
+        );
+
+        if (cantidad > 0) {
+
+            total = total + cantidad * listaBebidas[i][1];
+
+            pedido += "<p>" + cantidad + " x " +
+            listaBebidas[i][0] + "</p>";
+
+        }
+
+    }
+
+
+    if (total == 0) {
+
+        document.getElementById("resultado").innerHTML =
+        "Selecciona al menos un producto.";
+
+    } else {
+
+        document.getElementById("resultado").innerHTML =
+
+        "<h5>¡Tu pedido ha sido registrado!</h5>" +
+
+        pedido +
+
+        "<h5>Total a pagar: $" + total + "</h5>" +
+
+        "<p>Te esperamos en la cafetería. Recuerda realizar tu pago.</p>" +
+
+        "<p>Tiempo aproximado de espera: 15 a 20 minutos.</p>";
+
+    }
+
+}
+
+
+mostrarProductos();
+mostrarBebidas();
+
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    var elementos = document.querySelectorAll(".collapsible");
+
+    M.Collapsible.init(elementos);
+
+});
+</script>
+
+</body>
+</html>
