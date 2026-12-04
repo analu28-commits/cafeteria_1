@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Registro</title>
+</head>
+<style>
+
+body {
+    background-color: #FFF8E1;
+    text-align: center;
+    font-family: 'Trebuchet MS', sans-serif;
+    padding: 50px;
+    color: #6D5142;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    color: #6D5142;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #8FAF7A;
+    font-size: 18px;
+}
+
+label {
+    font-family: Georgia, serif;
+    color: #6D5142;
+    font-size: 17px;
+}
+
+input, select {
+    background-color: white;
+    border: 1px solid #BCA89A;
+    border-radius: 3px;
+    padding: 8px;
+    font-family: Arial, sans-serif;
+    color: #6D5142;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #8FAF7A;
+}
+
+button {
+    background-color: #B7D7A8;
+    color: #6D5142;
+    border: none;
+    border-radius: 3px;
+    padding: 10px 25px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #A7C957;
+}
+
+</style>
+
+<body>
+
+    <h1>Registro a Cafetería</h1>
+
+    <p>Ingresa tus datos para continuar</p>
+
+    <label>Nombre completo:</label>
+    <input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+    <br><br>
+
+    <label>Tipo de usuario:</label>
+
+    <select id="tipo">
+        <option value="">Selecciona una opción</option>
+        <option value="Alumno">Alumno</option>
+        <option value="Maestro">Maestro</option>
+    </select>
+
+    <br><br>
+
+<button type="button" onclick="siguiente()">Siguiente</button>
+
+<a id="enlace"></a>
+
+<script>
+    function siguiente() {
+        var nombre = document.getElementById("nombre").value;
+        var tipo = document.getElementById("tipo").value;
+
+        if (nombre == "" || tipo == "") {
+            document.getElementById("mensaje").innerHTML = "Completa todos los datos";
+        } else {
+            document.getElementById("enlace").href = "inicio2.html?nombre=" + encodeURIComponent(nombre) + "&tipo=" + tipo;
+            document.getElementById("enlace").click();
+        }
+    }
+</script>
+
+<p id="mensaje"></p>
+
+<a id="enlace"></a>
+
+</body>
+
+</html>
